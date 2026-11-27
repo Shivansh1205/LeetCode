@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/Shivansh1205/LeetCode/tree/main/3661-maximum-walls-destroyed-by-robots/) | Hard |
 | [3699-number-of-zigzag-arrays-i](https://github.com/Shivansh1205/LeetCode/tree/main/3699-number-of-zigzag-arrays-i/) | Hard |
 | [3742-maximum-path-score-in-a-grid](https://github.com/Shivansh1205/LeetCode/tree/main/3742-maximum-path-score-in-a-grid/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Shivansh1205/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Shivansh1205/LeetCode/tree/main/3954-sum-of-compatible-numbers-in-range-i/) | Easy |
 | [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/Shivansh1205/LeetCode/tree/main/4108-minimum-cost-to-make-red-nodes-connected/) | Medium |
 ## Hash Table
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/Shivansh1205/LeetCode/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Shivansh1205/LeetCode/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3905-multi-source-flood-fill](https://github.com/Shivansh1205/LeetCode/tree/main/3905-multi-source-flood-fill/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Shivansh1205/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [4020-elevator-requests-i](https://github.com/Shivansh1205/LeetCode/tree/main/4020-elevator-requests-i/) | Easy |
 | [4107-count-valid-suffix-sorts-i](https://github.com/Shivansh1205/LeetCode/tree/main/4107-count-valid-suffix-sorts-i/) | Medium |
 ## Binary Search
@@ -915,6 +917,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shivansh1205/LeetCode/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Shivansh1205/LeetCode/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shivansh1205/LeetCode/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/Shivansh1205/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
